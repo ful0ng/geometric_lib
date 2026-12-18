@@ -15,29 +15,33 @@ Geometric Lib — учебная библиотека на Python для выч�
 
 ## Описание функций
 
-### circle.py
+### `circle.py`
 
-#### area(r)
+#### `area(r)`
 
-Принимает радиус круга r, возвращает площадь круга.
+Принимает радиус круга `r`, возвращает площадь круга.
 
 Пример вызова:
 
+```python
 from circle import area
 
 area(3)
 # 28.274333882308138
-#### `perimeter(r)
+```
 
-Принимает радиус круга r, возвращает длину окружности.
+#### `perimeter(r)`
+
+Принимает радиус круга `r`, возвращает длину окружности.
 
 Пример вызова:
 
-``python
+```python
 from circle import perimeter
 
 perimeter(3)
 # 18.84955592153876
+```
 
 ### `square.py`
 
@@ -47,11 +51,12 @@ perimeter(3)
 
 Пример вызова:
 
-python
+```python
 from square import area
 
 area(5)
 # 25
+```
 
 #### `perimeter(a)`
 
@@ -59,11 +64,12 @@ area(5)
 
 Пример вызова:
 
-python
+```python
 from square import perimeter
 
 perimeter(5)
 # 20
+```
 
 ### `rectangle.py`
 
@@ -73,11 +79,12 @@ perimeter(5)
 
 Пример вызова:
 
-python
+```python
 from rectangle import area
 
 area(3, 4)
 # 12
+```
 
 #### `perimeter(a, b)`
 
@@ -85,11 +92,12 @@ area(3, 4)
 
 Пример вызова:
 
-python
+```python
 from rectangle import perimeter
 
 perimeter(3, 4)
 # 14
+```
 
 ### `triangle.py`
 
@@ -99,11 +107,12 @@ perimeter(3, 4)
 
 Пример вызова:
 
-python
+```python
 from triangle import area
 
 area(4, 5)
 # 10.0
+```
 
 #### `perimeter(a, b, c)`
 
@@ -111,17 +120,17 @@ area(4, 5)
 
 Пример вызова:
 
-python
+```python
 from triangle import perimeter
 
 perimeter(3, 4, 5)
 # 12
-`
+```
 
 ## История изменения проекта
 
 | Хеш коммита | Сообщение коммита |
 |---|---|
-| `<66bde12>` | `<Добавлен файл triangle.py>` |
-| `<057055c>` | `<Добавлен файл rectangle.py>` |
-| `<d078c8d>` | `<L-03: Добавлены docs>` |
+| `66bde12` | Добавлен файл triangle.py |
+| `057055c` | Добавлен файл rectangle.py |
+| `d078c8d` | L-03: Добавлены docs |
